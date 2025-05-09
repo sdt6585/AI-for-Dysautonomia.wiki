@@ -1,4 +1,4 @@
-> I'm sharing this both to share what I've learned and to get feedback from others.  Feel free to chine in with what's been useful to you, where I might be going wrong, crazy hallucinations that I've missed in the documents that AI generated, etc.
+> I'm sharing this both to share what I've learned and to get feedback from others.  Feel free to chime in with what's been useful to you, where I might be going wrong, crazy hallucinations that I've missed in the documents that AI generated, etc.
 
 I've been trying to use AI (Chat GPT primarily with some Claude, mostly because Deepseek is overloaded often and Gemini tells me to go see a doctor too frequently and just annoys me personally).
 
