@@ -46,6 +46,7 @@ I use it for four main things:
 ### Medical Planning/Questions/Treatment Strategy:
 >This has helped me be a better patient, become more comfortable advocating for myself, and helped me learn the right terminology to use when interacting with doctors.  It's also just been a good tool when I have a stray thought or medical fear to say - "How do I know I don't have an adrenal medulla tumor" and have that fear validated, checked against my lab tests and get potential path to  knowing the answer to that rather than just worrying about it every time my brain is racing because I'm full of norepinephrine post syncope.
 - I setup a project that tells chat gpt that it is being evaluated as a tool to help doctors and validate their diagnoses , to provide a differential diagnosis based on presented information, and order those by likelihood with a percentage for likelihood.  Additionally, I tell it that it might just be used for patient education and upload my lab test results and symptom tracking information as project files.
+   - [Example Project Instructions](https://github.com/sdt6585/AI-for-Dysautonomia/wiki/Medical-Advisor-%E2%80%90-Example-Project-Instructions)
 - I ask questions like the following:
 	- I felt this way today/over the past week (describe symptoms)- what do you think is going on? What can I do about it?
 	- The doctor told me to do XXXX, is that the best treatment or are there better alternatives? Rank the potential treatments by magnitude of effect on my symptoms.
