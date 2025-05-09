@@ -22,6 +22,7 @@ I use it for four main things:
 ### Real Time Life Coach
 > This has been incredibly useful when my memory and cognition decline to help me choose what to do, remember what I planned to do, and choose strategic rest when things start to decline.
 - I setup a project that describes the kind of life coach I want, my personality, communication/social goals, my approach to task management, and psychological thinkers I want it to draw upon in it's responses.
+  - [Example Instructions](https://github.com/sdt6585/AI-for-Dysautonomia/wiki/Life-Coach-%E2%80%90-Example-Project-Instructions)
 - I talk to it all day, but specifically:
 	- Symptom Tracking/Logging:
 		- Log Morning/Evening vitals (laying/standing BP/HR on waking, BP on laying down and 10 minutes later at night)
