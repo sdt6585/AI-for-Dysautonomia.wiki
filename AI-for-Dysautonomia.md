@@ -39,6 +39,7 @@ I use it for four main things:
 ### Nutrition/Fluid Tracking
 > This has been easier for me than using an app - just using speech to text to describe what I eat/drink is easier than logging it all perfectly in an app though it has some challenges in that it can be very wrong sometimes.  I find the ease of use worth the frustration of hallucinations but this may not be fore everyone.
 - I setup a project that describes my nutrition goals (min. and goal protein/sat fat, target calorie range, target fluid intake, target sodium/potassium goals).  I tell it how I want data formatted, and some key nutrition facts for things it gets wrong often.  I also told it that my goal is to fuel my body not to meet my nutrition or weight goals perfectly and to help remind me of that and some tips for when I want to binge eat when hyperadrenergic (ie, eat something healthy and filling, chug water, and go for a 5 min walk before ordering a pizza)
+   - [Example Project Instructions](https://github.com/sdt6585/AI-for-Dysautonomia/wiki/Nutrition-Coach-%E2%80%90-Example-Project-Instructions)
 - I dictate using voice to text when I have a drink/eat something.
 	- Side note - this has somehow helped me get more consistent about making 2 L of electrolyte water every morning and taking it with me since I feel like I achieved something when I log it all early in the day and then feel like I have to drink it so that I'm honest....with the computer.  It's weird but it works for me.
 
